@@ -1,6 +1,6 @@
 -- For making console logs in more varied ways than print()
 local function log(text, sev)
-  print(text)
+  print("["..string.upper(sev).."]"..text)
 end
 
 return {
